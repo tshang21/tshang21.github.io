@@ -149,9 +149,19 @@
 
       <article class="entry no-thumb">
         <div>
-          <h3>Wireless Link Scheduling with Graph Signal Diffusion</h3>
+          <h3><a href="https://arxiv.org/abs/2611.08274" target="_blank" rel="noopener">Wireless Link Scheduling with Graph Signal Diffusion</a></h3>
           <p class="authors"><strong>T. Shang</strong>, R. García Camargo, Y. B. Uslu, A. Ribeiro</p>
           <p class="venue">Under review at <em>ICASSP 2027</em></p>
+          <p class="entry-links"><a href="https://arxiv.org/abs/2611.08274" target="_blank" rel="noopener">arXiv</a></p>
+          <p class="desc">A graph signal diffusion model with a U-GNN denoiser that learns distributions over wireless link schedules. Trained on 500-link networks, it transfers zero-shot to 5,000 links, keeping about 96% of the expert’s throughput while running up to 70× faster.</p>
+        </div>
+      </article>
+
+      <article class="entry no-thumb">
+        <div>
+          <h3>Transferable Graph Transformers for Shortest Path Estimation on Terrain Manifolds</h3>
+          <p class="authors">J. Porras-Valenzuela, Z. Wang, <strong>T. X. Shang</strong>, Y. Wang, A. Ribeiro</p>
+          <p class="venue"><em>Asilomar Conference on Signals, Systems, and Computers</em>, 2026</p>
         </div>
       </article>
 
@@ -159,7 +169,7 @@
         <div>
           <h3><a href="https://arxiv.org/abs/2602.15239" target="_blank" rel="noopener">Size-Transferability of Graph Transformers with Convolutional Positional Encodings</a></h3>
           <p class="authors">J. Porras-Valenzuela, Z. Wang, <strong>T. Shang</strong>, Y. Wang, A. Ribeiro</p>
-          <p class="venue">Under review at <em>ICLR 2027</em></p>
+          <p class="venue">arXiv preprint, 2026</p>
           <p class="entry-links"><a href="https://arxiv.org/abs/2602.15239" target="_blank" rel="noopener">arXiv</a></p>
           <p class="desc note">An earlier version, <em>Transferability of Graph Transformers with Convolutional Positional Encodings</em>, was presented at the NPGML Workshop at NeurIPS 2025.</p>
         </div>
@@ -171,8 +181,17 @@
         <div class="thumb"><video src="recurrent-f3.mp4" autoplay muted loop playsinline aria-label="Event camera on an urban drive: ground-truth events on top, Recurrent F3 forecast in orange below"></video></div>
         <div>
           <h3>Recurrent Fast Feature Field</h3>
-          <p class="venue">LyRL, 2026</p>
-          <p class="desc">A recurrent extension of Fast Feature Field (F³) that forecasts event-camera features 100 ms into the future.</p>
+          <p class="venue">GRASP Lab, 2026</p>
+          <p class="desc">A recurrent extension of Fast Feature Field (F³) that adds an ego-motion-conditioned convolutional GRU at the U-Net bottleneck, so scene dynamics propagate in latent space. It forecasts events 100 ms ahead with no new observations, reaching 2.5× the future-event F1 of a persistence baseline on M3ED.</p>
+        </div>
+      </article>
+
+      <article class="entry">
+        <div class="thumb" data-motif="events"></div>
+        <div>
+          <h3>Event-Based Localization and Mapping for High-Speed Flight</h3>
+          <p class="venue">GRASP Lab, 2026</p>
+          <p class="desc">Predictive representations for monocular event-inertial localization and mapping in fast, low-light flight. One shared representation serves keypoint detection, optical flow and metric depth, feeding state estimation with OpenVINS at 100 Hz and dense mapping at 10 Hz.</p>
         </div>
       </article>
 
@@ -181,7 +200,7 @@
         <div>
           <h3>Graph Foundation Models for Robotic Navigation</h3>
           <p class="venue">Master’s thesis, 2026</p>
-          <p class="desc">Transferable graph representations of partially observed environments for robot navigation, built to generalize across environment sizes and layouts.</p>
+          <p class="desc">Self-supervised learning of transferable graph representations for planning in large, partially observed environments, using sparse graph transformers that generalize across spatial scales and graph topologies.</p>
         </div>
       </article>
 
@@ -190,9 +209,9 @@
       <article class="entry">
         <div class="thumb" data-anim="carpo"></div>
         <div>
-          <h3>carpo: Wearable Data Collection for Robot Hand Learning</h3>
-          <p class="venue">Senior design, 2026</p>
-          <p class="desc">An EMG wristband paired with an egocentric camera to collect hand-motion and fingertip-force data for training robot hands.</p>
+          <h3>carpo: Multimodal EMG and Vision for Hand Pose and Force Estimation</h3>
+          <p class="venue">Senior design, with Pratik Chaudhari and Michael Posa, 2026</p>
+          <p class="desc">A wearable rig that pairs an 18-channel EMG wristband with a head-mounted camera, plus a tactile glove for force calibration, with 5 hours of synchronized data collected so far. I lead the models that estimate hand pose under occlusion and normal and shear fingertip forces, which will be used to train robot hand policies.</p>
         </div>
       </article>
 
@@ -201,7 +220,7 @@
         <div>
           <h3>Drone Racing with Reinforcement Learning</h3>
           <p class="venue">2025</p>
-          <p class="desc">A PPO policy for quadcopter gate racing, trained in Isaac Lab and deployed on a real drone.</p>
+          <p class="desc">A PPO policy for quadcopter gate racing, trained in Isaac Lab with reward shaping, a curriculum and domain randomization, then transferred to a physical quadcopter that flew the gates on its own.</p>
         </div>
       </article>
 
@@ -210,7 +229,7 @@
         <div>
           <h3>Robustness of Masked Autoencoders under Visual Perturbations</h3>
           <p class="venue">2025</p>
-          <p class="desc">How the shape of the mask affects the robustness of masked autoencoder features to visual perturbations.</p>
+          <p class="desc">How the shape of the mask (random, grid, center block, left block) affects the robustness of masked autoencoder features. Patch shuffling hurt most, which suggests the features rely more on patch layout than on color or texture.</p>
         </div>
       </article>
 
@@ -219,11 +238,11 @@
         <div>
           <h3>Contact-Rich Control: Trajectory Optimization vs. RL</h3>
           <p class="venue">2025</p>
-          <p class="desc">A contact-invariant trajectory optimizer in JAX/Brax, compared against PPO on Walker2d.</p>
+          <p class="desc">A trajectory optimizer inspired by Contact-Invariant Optimization, built in JAX/Brax with spline actions, differentiable rollouts and contact slack variables. Against PPO on Walker2d, PPO walked more stably while the optimizer was sensitive to initialization and loss weights.</p>
         </div>
       </article>
 
-      <footer>Last updated October 2026.</footer>
+      <footer>Last updated December 2026.</footer>
     </main>
   </div>
 
